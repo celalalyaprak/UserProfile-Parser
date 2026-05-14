@@ -83,8 +83,8 @@ LinkedIn-Profile-Data-Extractor/
 
 ## **Contact**
 
-**Author:** Guan-Wei Huang
-**Email:** gwhuang24@gmail.com
+**Author:** Celal Alyaprak
+**Email:** celalalyaprak@gmail.com
 
 ## **License**
 
